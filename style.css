@@ -1,0 +1,7 @@
+body{margin:0;background:#1e1e26;color:#f6ead2;font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 22px 60px}
+h1{font-family:Georgia,serif;color:#f2c14e;font-size:40px;margin:.2em 0}
+h2{color:#f2c14e;font-size:21px;margin-top:1.8em}
+a{color:#7fd9d0}
+img.icon{width:120px;height:120px;border-radius:26px}
+.muted{color:#b9ad97;font-size:15px}
