@@ -1,13 +1,13 @@
 # Hushushus – Privacy policy
 
-*Last updated 19 December 2026*
+*Last updated 19 December 2026 (banner ads added)*
 
 Hushushus is made by Hayer Software Limited, a company registered in England and Wales ("we", "us"). This policy explains what the Hushushus game does with information about you.
 
 ## Summary
 - No account and no sign-in. We never ask for your name, email or contacts.
 - Your game progress stays on your device.
-- Optional rewarded ads are provided by Google AdMob. Ads only play when you tap a ▶ button.
+- Ads are provided by Google AdMob: a small banner at the top of the screen, and optional video ads that only play when you tap a ▶ button. Supporter Pack owners see no banner.
 - We use Google Analytics for Firebase to understand how the game is played (for example, which features are used), so we can improve it.
 - Purchases are handled by Google Play. We never see your payment details.
 
@@ -15,7 +15,7 @@ Hushushus is made by Hayer Software Limited, a company registered in England and
 Your progress (gains, upgrades, cat style, daily challenges and settings) is saved only on your own device, inside the app. It is deleted when you uninstall the app or clear its data.
 
 ## Advertising (Google AdMob)
-Hushushus shows rewarded video ads only when you choose to watch one (for example, "2× gains" or "Double it"). These ads are served by Google AdMob. To show and measure ads, Google may collect device information such as your advertising ID, IP address, approximate location derived from your IP address, and information about ad interactions. In the UK, EEA and Switzerland we ask for your consent before personalised ads are shown, and you can change your choice at any time from the Privacy button in the in-game Shop. You can also reset or delete your advertising ID in your device's settings.
+Hushushus shows a small banner ad at the top of the screen (not shown to Supporter Pack owners) and rewarded video ads only when you choose to watch one (for example, "2× gains" or "Double it"). These ads are served by Google AdMob. To show and measure ads, Google may collect device information such as your advertising ID, IP address, approximate location derived from your IP address, and information about ad interactions. In the UK, EEA and Switzerland we ask for your consent before personalised ads are shown, and you can change your choice at any time from the Privacy button in the in-game Shop. You can also reset or delete your advertising ID in your device's settings.
 Google's privacy policy: https://policies.google.com/privacy
 How Google uses information from apps that use its services: https://policies.google.com/technologies/partner-sites
 
